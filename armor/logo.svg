@@ -1,0 +1,12 @@
+<svg viewBox="0 0 40 46" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="shieldClip">
+      <path d="M20 2 L36 8 V21 C36 32.5 29 40 20 44 C11 40 4 32.5 4 21 V8 Z" />
+    </clipPath>
+  </defs>
+  <path d="M20 2 L36 8 V21 C36 32.5 29 40 20 44 C11 40 4 32.5 4 21 V8 Z" fill="#5C8DFF" />
+  <g clip-path="url(#shieldClip)">
+    <rect x="0" y="16.4" width="40" height="2.6" fill="#0B0E14" />
+    <rect x="0" y="26.8" width="40" height="2.6" fill="#0B0E14" />
+  </g>
+</svg>

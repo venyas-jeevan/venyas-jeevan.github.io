@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Page not found</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:32rem;margin:20vh auto;padding:0 1.25rem;color:#1f2937;background:#fff}a{color:#1d4ed8}</style>
+<script>
+/* Deep links into a demo (e.g. /quench/findings/12) are handled by that demo's own app. */
+(function () {
+  var t = location.pathname.split("/")[1];
+  if (["armor","cipher","warden","cordon","quench","graft","sever","tether","probe","horizon"].indexOf(t) < 0) return;
+  fetch("/" + t + "/index.html").then(function (r) { return r.text(); }).then(function (h) { document.open(); document.write(h); document.close(); });
+})();
+</script></head><body><h1>Page not found</h1><p>There's nothing at this address. <a href="/">Go to the home page</a>.</p></body></html>
